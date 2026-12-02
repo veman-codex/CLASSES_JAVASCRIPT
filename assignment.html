@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOG IN FORM</title>
+    <link rel="stylesheet" href="assignment.css">
+</head>
+<body>
+    <div class="form-container">
+
+        <div class="form-header">
+            <span class="icon">★</span>
+            <h1>Create Account</h1>
+            <p>Join our community today!</p>
+        </div>
+
+        <!-- <form action="#" method="post"> -->
+
+            <div class="input-group">
+                <label for="nameInput">Full Name</label>
+                <input type="text" id="nameInput"
+                name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="input-group">
+                <label for="emailInput">Gmail Address</label>
+                <input type="email" id="emailInput"
+                name="email" placeholder="example@gmail.com"
+                pattern="[a-zA-Z0-9._%+-]+@gmail\.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="phoneInput">Phone Number</label>
+                <input type="text" id="phoneInput"
+                name="phone" placeholder="Enter phone number" required>
+            </div>
+
+            <div class="input-group">
+                <label for="passwordInput">Password</label>
+                <input type="text" id="passwordInput"
+                name="password" placeholder="Create a password"
+                minlength="8" required>
+            </div>
+
+            <br>
+
+            <button type="button" id="hiBtn">Submit</button>
+
+            <br><br>
+
+            <p id="nameOutput"></p>
+            <p id="emailOutput"></p>
+            <p id="phoneOutput"></p>
+            <p id="passwordOutput"></p>
+
+        <!-- </form> -->
+
+        <p class="footer-text">
+            Your journey starts here.
+        </p>
+
+    </div>
+
+    <script src="form.js"></script>
+
+</body>
+</html>
